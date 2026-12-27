@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy for Auto Social</title>
+  <meta name="description" content="What data Auto Social accesses, where it is kept, who receives it and how to delete it.">
+  <link rel="canonical" href="https://duythanh3101.github.io/privacy/">
+  <link rel="alternate" hreflang="en" href="https://duythanh3101.github.io/privacy/">
+  <link rel="alternate" hreflang="vi" href="https://duythanh3101.github.io/vi/privacy/">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/">Auto Social</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/privacy/" aria-current="page">Privacy policy</a>
+        <a href="/terms/">Terms of service</a>
+        <a href="/vi/privacy/" lang="vi" hreflang="vi">Tiếng Việt</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+<article class="legal">
+      <h1>Privacy policy</h1>
+      <p class="date">Effective December 28, 2026</p>
+      <p>Auto Social uploads videos from your computer to your own social media accounts. This policy covers the app and this website.</p>
+      <p>Auto Social runs on your computer. It has no server of ours behind it, so the developer does not receive your videos, captions, account tokens or posting history.</p>
+      <h2 id="youtube">YouTube API Services</h2>
+      <p>Auto Social uses YouTube API Services to upload videos. Google’s handling of your data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. By using the YouTube features you also agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+      <h2 id="access">Data the app accesses</h2>
+      <div class="scroll"><table><thead><tr><th scope="col">Data</th><th scope="col">Why it is used</th></tr></thead><tbody><tr><td>Google sign-in tokens, limited to the <code>youtube.upload</code> permission</td><td>To upload the videos you choose to your YouTube channel, and to stay connected</td></tr><tr><td>Videos, titles, captions and publish times you add</td><td>To create the posts you ask for</td></tr><tr><td>The video ID, link and status a platform returns after an upload</td><td>To show you the result and avoid posting the same video twice</td></tr><tr><td>Facebook Page access token, Page name and linked Instagram username</td><td>To check the connection and post Reels to your Page and Instagram account</td></tr><tr><td>TikTok sign-in tokens, with the <code>user.info.basic</code>, <code>video.upload</code> and <code>video.publish</code> permissions</td><td>To send videos to your TikTok account</td></tr></tbody></table></div>
+      <p>The app does not read your YouTube channel, existing videos, comments, subscribers or statistics.</p>
+      <h2 id="storage">Where data is kept</h2>
+      <p>Everything is stored in the Auto Social folder on your computer: tokens and the video list in <code>data</code>, video files in <code>media</code>, and settings, including the Facebook token, in <code>.env</code>. It stays there until you delete it. Anyone who can open that folder can read these files, so protect the computer you use.</p>
+      <h2 id="sharing">Who receives data</h2>
+      <p>When you post, the app sends the video, its text and its settings directly to the platforms you selected: Google (YouTube), Meta (Facebook and Instagram) or TikTok. Each token is sent only to the platform that issued it.</p>
+      <p>Those companies handle what they receive under their own policies: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.facebook.com/privacy/policy/">Meta</a> and <a href="https://www.tiktok.com/legal/privacy-policy">TikTok</a>.</p>
+      <p>We do not sell data, show ads, use analytics in the app, or use your data to train AI models.</p>
+      <h2 id="limited-use">Limited use of Google data</h2>
+      <p>Auto Social’s use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+      <h2 id="revoke">Remove access and delete data</h2>
+      <ul><li><strong>Stop YouTube access:</strong> open <a href="https://myaccount.google.com/permissions">your Google Account permissions</a> and remove Auto Social. The stored tokens stop working.</li><li><strong>Delete the YouTube tokens:</strong> close the app and delete <code>data/youtube-token.json</code>.</li><li><strong>Delete the TikTok tokens:</strong> delete <code>data/tiktok-token.json</code>, and remove the app in your TikTok settings.</li><li><strong>Delete the Facebook token:</strong> clear <code>FACEBOOK_PAGE_ACCESS_TOKEN</code> in <code>.env</code>, and remove the app in your Facebook settings.</li><li><strong>Delete everything:</strong> delete the Auto Social folder.</li></ul>
+      <p>Videos already posted stay on each platform until you delete them there.</p>
+      <p>If you need help, email <a href="mailto:duythanh3101@gmail.com">duythanh3101@gmail.com</a>. If you have emailed us and want those messages deleted, ask and we will delete them within 7 days.</p>
+      <h2 id="cookies">Cookies and this website</h2>
+      <p>While you connect YouTube or TikTok, the app sets a short-lived cookie in your browser to confirm that the sign-in is yours. It is removed when the sign-in finishes.</p>
+      <p>This website sets no cookies and has no analytics. It is hosted on GitHub Pages, which may log visitors’ IP addresses for security, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+      <h2 id="children">Children</h2>
+      <p>Auto Social is not directed at children under 13.</p>
+      <h2 id="changes">Changes to this policy</h2>
+      <p>If the app starts handling data differently, this page and its effective date will be updated before the change takes effect.</p>
+      <h2 id="contact">Contact</h2>
+      <p>Send privacy questions or complaints to <a href="mailto:duythanh3101@gmail.com">duythanh3101@gmail.com</a>.</p>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Auto Social is an independent app. It is not made or endorsed by YouTube, Google, Meta or TikTok.</p>
+      <nav>
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/terms/">Terms of service</a>
+        <a href="mailto:duythanh3101@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
